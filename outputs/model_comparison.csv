@@ -1,0 +1,6 @@
+Model,Rank,CV RMSE (train),Test RMSE,Test MAE,Test R2,Train R2,Overfit gap
+Gradient Boosting,1,0.4519,0.4379,0.2845,0.8537,0.9181,0.0644
+Random Forest,2,0.4784,0.4754,0.3026,0.8276,0.9636,0.136
+Decision Tree,3,0.57,0.5662,0.3703,0.7553,0.842,0.0867
+Ridge Regression,4,0.6694,0.6648,0.4765,0.6628,0.6714,0.0087
+Linear Regression,5,0.6694,0.6648,0.4765,0.6628,0.6714,0.0087
